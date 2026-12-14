@@ -5,7 +5,7 @@ ruby file: ".ruby-version"
 gem 'bootsnap', '>= 1.1.0', require: false
 gem 'rails', '~> 8.1.4.1'
 gem 'pg', '>= 0.18', '< 2.0'
-gem 'puma', '~> 7.2'
+gem 'puma', '~> 8.1'
 gem 'jwt'
 gem 'sentry-rails', '~> 5.13'
 gem 'sentry-ruby', '~> 5.13'
