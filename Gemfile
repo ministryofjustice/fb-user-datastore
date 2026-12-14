@@ -7,8 +7,8 @@ gem 'rails', '~> 8.1.4.1'
 gem 'pg', '>= 0.18', '< 2.0'
 gem 'puma', '~> 7.2'
 gem 'jwt'
-gem 'sentry-rails', '~> 5.13'
-gem 'sentry-ruby', '~> 5.13'
+gem 'sentry-rails', '~> 7.3'
+gem 'sentry-ruby', '~> 7.3'
 gem 'tzinfo-data'
 
 group :development, :test do
